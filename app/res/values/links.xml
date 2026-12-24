@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 发布后把地址填在这里，再重新打包即可。 -->
+    <string name="github_url" translatable="false"></string>
+    <!-- 迁移桥构建时由 build-bridge.sh 改成新包名；正常安装包留空。 -->
+    <string name="migration_target_package" translatable="false"></string>
+</resources>

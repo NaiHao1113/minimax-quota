@@ -1,0 +1,22 @@
+# 本地构建产物
+/build/
+/build-test/
+/build-beta/
+/sdk/
+*.apk
+*.idsig
+
+# 签名文件：不要提交
+*.keystore
+*.jks
+*.p12
+
+# IDE / 本地配置
+.idea/
+.gradle/
+local.properties
+*.iml
+.DS_Store
+
+# 本地工具
+/tools/

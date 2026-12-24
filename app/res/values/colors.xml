@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple">#6B4EFF</color>
+    <color name="bg">#F7F5FF</color>
+    <color name="card">#FFFFFF</color>
+    <color name="text">#1F1B2E</color>
+    <color name="muted">#7A7390</color>
+    <color name="hint">#A8A1BD</color>
+    <color name="stroke">#E9E4F7</color>
+    <color name="input_bg">#FBFAFF</color>
+    <color name="input_stroke">#E2DCF5</color>
+    <color name="progress_bg">#E9E4FF</color>
+    <color name="error">#C43D3D</color>
+    <color name="green">#1F9D6B</color>
+    <color name="green_bg">#E4F6EE</color>
+    <color name="stopped_bg">#EEECF4</color>
+    <color name="white">#FFFFFF</color>
+    <color name="nav">#1F1B2E</color>
+    <color name="launcher_bg">#6B4EFF</color>
+</resources>
